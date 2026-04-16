@@ -1,0 +1,16 @@
+------------POST-----------
+http://127.0.0.1:5000/Cachorros
+---------------------------
+
+Body - raw - JSON
+
+{
+    "mensagem": "Cachorro cadastrado com sucesso.",
+    "cachorrro": {
+        "id": 1,
+        "nome": "Princesa",
+        "raca": "Pitbull",
+        "idade": 4
+    }
+}
+
